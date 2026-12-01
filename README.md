@@ -13,7 +13,7 @@ A static academic website designed for free GitHub Pages hosting. No build step 
 - `styles.css`: shared colours, typography, and responsive layout
 - `assets/mark.svg`: site icon
 
-Open `index.html` in your browser to preview. Bracketed text is a placeholder for your information. The profile initials can later be replaced with a photograph. Shared navigation and profile details appear in each HTML page, so update them consistently. Fonts load from Google Fonts with system fallbacks.
+Open `index.html` in your browser to preview. The pages are populated from the supplied 2026 CV and publication. The sidebar uses a CSS hexagonal frame around the supplied portrait. Original CV and paper downloads are in assets/documents. The exact ICRS talk title and the NHSN talk details remain to be confirmed. Shared navigation and profile details appear in each HTML page, so update them consistently. Fonts load from Google Fonts with system fallbacks.
 
 ## Enable GitHub Pages
 
