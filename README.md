@@ -13,7 +13,7 @@ A static academic website designed for free GitHub Pages hosting. No build step 
 - `styles.css`: shared colours, typography, and responsive layout
 - `assets/mark.svg`: site icon
 
-Open `index.html` in your browser to preview. The pages are populated from the supplied 2026 CV and publication. The sidebar uses a CSS hexagonal frame around the supplied portrait. Original CV and paper downloads are in assets/documents. The ICRS talk title has been added from the supplied presentation slide. NHSN talk details remain to be confirmed. Shared navigation and profile details appear in each HTML page, so update them consistently. Fonts load from Google Fonts with system fallbacks.
+Open `index.html` in your browser to preview. The pages are populated from the supplied 2026 CV and publication. The sidebar uses a CSS decagonal frame around the supplied portrait. The original CV download is in assets/documents. Publications link to Frontiers; the standalone paper PDF is intentionally not distributed here. The ICRS talk title has been added from the supplied presentation slide. NHSN talk details remain to be confirmed. Shared navigation and profile details appear in each HTML page, so update them consistently. Fonts load from Google Fonts with system fallbacks.
 
 ## Enable GitHub Pages
 
@@ -42,3 +42,9 @@ Official documentation:
 - https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
 - https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/verifying-your-custom-domain-for-github-pages
 - https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site
+
+## Identification tools — adaptation in progress
+
+The Teaching page links to the existing fish and coral tools while hosting for adapted copies is being decided. Both originals include shared uploads and moderation, which require a server. GitHub Pages can serve the study features but not those shared workflows. The source and bundled images have been retrieved locally; they are not yet published as adapted copies.
+
+The standalone publication PDF has been removed from the current website so that readers go to Frontiers. Earlier Git commits may still contain that PDF.
