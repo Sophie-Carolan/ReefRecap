@@ -43,8 +43,12 @@ Official documentation:
 - https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/verifying-your-custom-domain-for-github-pages
 - https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site
 
-## Identification tools — adaptation in progress
+## Integrated identification tools
 
-The Teaching page links to the existing fish and coral tools while hosting for adapted copies is being decided. Both originals include shared uploads and moderation, which require a server. GitHub Pages can serve the study features but not those shared workflows. The source and bundled images have been retrieved locally; they are not yet published as adapted copies.
+The Teaching cards open fish-id.html and coral-id.html inside this website. Each page embeds its own rebranded, published Sites copy, preserving photo uploads and peer review. The main website can remain on GitHub Pages; the hosted tools provide their independent server/database/storage functions and do not need a local server or VPN.
 
-The standalone publication PDF has been removed from the current website so that readers go to Frontiers. Earlier Git commits may still contain that PDF.
+Editable source snapshots and licensing notes are in learning-tools/. The full tool URLs are documented there. The originals remain unchanged, and their existing community records/photos were not copied.
+
+The homepage and publications page include a collaboration invitation. Official funding/partner logos are stored locally in assets/logos and linked to the organisations. Logo sources: ONE Planet DTP’s official page (research.ncl.ac.uk/one-planet/) for ONE Planet, NERC/UKRI, Newcastle, and Northumbria; Operation Wallacea’s official site (opwall.com) for its logo. Keep logos in their original colours and proportions.
+
+The publication PDF is intentionally not served here; visitors go to Frontiers. Earlier Git commits may still contain the previously added PDF.

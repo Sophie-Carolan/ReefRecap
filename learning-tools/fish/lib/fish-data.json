@@ -1,0 +1,973 @@
+[
+  {
+    "id": 1,
+    "family": "Aulostomidae",
+    "common": "Trumpetfish",
+    "scientific": "Aulostomus maculatus",
+    "cue": "Extremely long, thin body • tubular snout • often hovers vertically",
+    "group": 9,
+    "groupTitle": "Odd-Shaped Swimmers",
+    "photos": [
+      {
+        "src": "photos/trumpetfish-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 2,
+    "family": "Sphyraenidae",
+    "common": "Great barracuda",
+    "scientific": "Sphyraena barracuda",
+    "cue": "Long torpedo body • pointed head • obvious jaws and teeth • dark side blotches",
+    "group": 2,
+    "groupTitle": "Silvery / Streamlined",
+    "photos": [
+      {
+        "src": "photos/great-barracuda-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 3,
+    "family": "Malacanthidae",
+    "common": "Sand tilefish",
+    "scientific": "Malacanthus plumieri",
+    "cue": "Long slender body • long dorsal and anal fins • hovers above sand or rubble",
+    "group": 9,
+    "groupTitle": "Odd-Shaped Swimmers",
+    "photos": [
+      {
+        "src": "photos/sand-tilefish-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 4,
+    "family": "Carangidae",
+    "common": "Horse-eye jack",
+    "scientific": "Caranx latus",
+    "cue": "Deep silvery body • very large eye • strongly forked tail • often schooling",
+    "group": 2,
+    "groupTitle": "Silvery / Streamlined",
+    "photos": [
+      {
+        "src": "photos/horse-eye-jack-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 5,
+    "family": "Carangidae",
+    "common": "Bar jack",
+    "scientific": "Caranx ruber",
+    "cue": "Deeply forked tail • narrow caudal peduncle • dark stripe along upper back",
+    "group": 2,
+    "groupTitle": "Silvery / Streamlined",
+    "photos": [
+      {
+        "src": "photos/bar-jack-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 6,
+    "family": "Lutjanidae",
+    "common": "Yellowtail snapper",
+    "scientific": "Ocyurus chrysurus",
+    "cue": "Grey body • bright yellow horizontal stripe • deeply forked yellow tail",
+    "group": 3,
+    "groupTitle": "Sloping Heads / Tapered Bodies",
+    "photos": [
+      {
+        "src": "photos/yellowtail-snapper-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 7,
+    "family": "Lutjanidae",
+    "common": "Mahogany snapper",
+    "scientific": "Lutjanus mahogoni",
+    "cue": "Silvery body • reddish fin margins • juveniles may show a dark side spot",
+    "group": 3,
+    "groupTitle": "Sloping Heads / Tapered Bodies",
+    "photos": [
+      {
+        "src": "photos/mahogany-snapper-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 8,
+    "family": "Lutjanidae",
+    "common": "Schoolmaster snapper",
+    "scientific": "Lutjanus apodus",
+    "cue": "Yellow fins • yellowish body • faint vertical bars may show",
+    "group": 3,
+    "groupTitle": "Sloping Heads / Tapered Bodies",
+    "photos": [
+      {
+        "src": "photos/schoolmaster-snapper-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 9,
+    "family": "Mullidae",
+    "common": "Yellow goatfish",
+    "scientific": "Mulloidichthys martinicus",
+    "cue": "Two chin barbels • yellow stripe • yellow tail • streamlined body",
+    "group": 9,
+    "groupTitle": "Odd-Shaped Swimmers",
+    "photos": [
+      {
+        "src": "photos/yellow-goatfish-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 10,
+    "family": "Mullidae",
+    "common": "Spotted goatfish",
+    "scientific": "Pseudupeneus maculatus",
+    "cue": "Two chin barbels • dark spots or blotches • colour can vary",
+    "group": 9,
+    "groupTitle": "Odd-Shaped Swimmers",
+    "photos": [
+      {
+        "src": "photos/spotted-goatfish-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 11,
+    "family": "Haemulidae",
+    "common": "French grunt",
+    "scientific": "Haemulon flavolineatum",
+    "cue": "Yellow body and stripes • all fins yellow • diagonal lines through mid-body",
+    "group": 3,
+    "groupTitle": "Sloping Heads / Tapered Bodies",
+    "photos": [
+      {
+        "src": "photos/french-grunt-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 12,
+    "family": "Haemulidae",
+    "common": "Bluestriped grunt",
+    "scientific": "Haemulon sciurus",
+    "cue": "Yellow body • obvious blue horizontal stripes • darker dorsal and caudal fins",
+    "group": 3,
+    "groupTitle": "Sloping Heads / Tapered Bodies",
+    "photos": [
+      {
+        "src": "photos/bluestriped-grunt-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 13,
+    "family": "Haemulidae",
+    "common": "Caesar grunt",
+    "scientific": "Haemulon carbonarium",
+    "cue": "Grey or silvery body • many fine yellow-gold horizontal stripes",
+    "group": 3,
+    "groupTitle": "Sloping Heads / Tapered Bodies",
+    "photos": [
+      {
+        "src": "photos/caesar-grunt-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 14,
+    "family": "Serranidae",
+    "common": "Nassau grouper",
+    "scientific": "Epinephelus striatus",
+    "cue": "Robust body • broad dark vertical bars • dark saddle at base of tail",
+    "group": 5,
+    "groupTitle": "Heavy Bodies / Large Mouths",
+    "photos": [
+      {
+        "src": "photos/nassau-grouper-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 15,
+    "family": "Serranidae",
+    "common": "Tiger grouper",
+    "scientific": "Mycteroperca tigris",
+    "cue": "Elongate grouper shape • strong dark vertical bars across body",
+    "group": 5,
+    "groupTitle": "Heavy Bodies / Large Mouths",
+    "photos": [
+      {
+        "src": "photos/tiger-grouper-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 16,
+    "family": "Serranidae",
+    "common": "Coney",
+    "scientific": "Cephalopholis fulva",
+    "cue": "Tiny blue spots • may be red, yellow or bicoloured • colour highly variable",
+    "group": 5,
+    "groupTitle": "Heavy Bodies / Large Mouths",
+    "photos": [
+      {
+        "src": "photos/coney-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 17,
+    "family": "Serranidae",
+    "common": "Graysby",
+    "scientific": "Cephalopholis cruentata",
+    "cue": "Reddish spots cover body and fins • dark spots along base of dorsal fin",
+    "group": 5,
+    "groupTitle": "Heavy Bodies / Large Mouths",
+    "photos": [
+      {
+        "src": "photos/graysby-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 18,
+    "family": "Serranidae",
+    "common": "Red hind",
+    "scientific": "Epinephelus guttatus",
+    "cue": "Red spots on body • comparatively clean fins • dark fin margins",
+    "group": 5,
+    "groupTitle": "Heavy Bodies / Large Mouths",
+    "photos": [
+      {
+        "src": "photos/red-hind-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 19,
+    "family": "Labridae",
+    "common": "Bluehead wrasse",
+    "scientific": "Thalassoma bifasciatum",
+    "cue": "TP: bright blue head and two dark vertical bars • juvenile white with black stripes",
+    "group": 6,
+    "groupTitle": "Pectoral-fin Swimmers / Obvious Scales",
+    "photos": [
+      {
+        "src": "photos/bluehead-wrasse-1.jpg"
+      },
+      {
+        "src": "photos/bluehead-wrasse-2.jpg"
+      },
+      {
+        "src": "photos/bluehead-wrasse-3.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 20,
+    "family": "Labridae",
+    "common": "Yellowhead wrasse",
+    "scientific": "Halichoeres garnoti",
+    "cue": "TP: yellow head and forebody with dark mid-body bar • juvenile yellow with blue stripe",
+    "group": 6,
+    "groupTitle": "Pectoral-fin Swimmers / Obvious Scales",
+    "photos": [
+      {
+        "src": "photos/yellowhead-wrasse-1.jpg"
+      },
+      {
+        "src": "photos/yellowhead-wrasse-2.jpg"
+      },
+      {
+        "src": "photos/yellowhead-wrasse-3.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 21,
+    "family": "Labridae",
+    "common": "Slippery dick",
+    "scientific": "Halichoeres bivittatus",
+    "cue": "Longitudinal dark stripe useful in juveniles • adults become multicoloured",
+    "group": 6,
+    "groupTitle": "Pectoral-fin Swimmers / Obvious Scales",
+    "photos": [
+      {
+        "src": "photos/slippery-dick-1.jpg"
+      },
+      {
+        "src": "photos/slippery-dick-2.jpg"
+      },
+      {
+        "src": "photos/slippery-dick-3.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 22,
+    "family": "Labridae",
+    "common": "Puddingwife",
+    "scientific": "Halichoeres radiatus",
+    "cue": "Robust wrasse • blue-green adults • radiating pink and blue facial lines",
+    "group": 6,
+    "groupTitle": "Pectoral-fin Swimmers / Obvious Scales",
+    "photos": [
+      {
+        "src": "photos/puddingwife-1.jpg"
+      },
+      {
+        "src": "photos/puddingwife-2.jpg"
+      },
+      {
+        "src": "photos/puddingwife-3.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 23,
+    "family": "Labridae",
+    "common": "Spanish hogfish",
+    "scientific": "Bodianus rufus",
+    "cue": "Yellow lower body • purple-red upper body • deeper-bodied than many wrasses",
+    "group": 6,
+    "groupTitle": "Pectoral-fin Swimmers / Obvious Scales",
+    "photos": [
+      {
+        "src": "photos/spanish-hogfish-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 24,
+    "family": "Labridae",
+    "common": "Hogfish",
+    "scientific": "Lachnolaimus maximus",
+    "cue": "Long pig-like snout • tall first dorsal spines • large body • colour variable",
+    "group": 6,
+    "groupTitle": "Pectoral-fin Swimmers / Obvious Scales",
+    "photos": [
+      {
+        "src": "photos/hogfish-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 25,
+    "family": "Scaridae",
+    "common": "Queen parrotfish",
+    "scientific": "Scarus vetula",
+    "cue": "TP blue-green • distinctive blue facial lines around mouth",
+    "group": 6,
+    "groupTitle": "Pectoral-fin Swimmers / Obvious Scales",
+    "photos": [
+      {
+        "src": "photos/queen-parrotfish-1.jpg"
+      },
+      {
+        "src": "photos/queen-parrotfish-2.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 26,
+    "family": "Scaridae",
+    "common": "Princess parrotfish",
+    "scientific": "Scarus taeniopterus",
+    "cue": "Juvenile and IP strongly striped • TP blue-green with mask-like facial markings",
+    "group": 6,
+    "groupTitle": "Pectoral-fin Swimmers / Obvious Scales",
+    "photos": [
+      {
+        "src": "photos/princess-parrotfish-1.jpg"
+      },
+      {
+        "src": "photos/princess-parrotfish-2.jpg"
+      },
+      {
+        "src": "photos/princess-parrotfish-3.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 27,
+    "family": "Scaridae",
+    "common": "Striped parrotfish",
+    "scientific": "Scarus iseri",
+    "cue": "Juvenile and IP strongly striped • large scales • clear parrot-like beak",
+    "group": 6,
+    "groupTitle": "Pectoral-fin Swimmers / Obvious Scales",
+    "photos": [
+      {
+        "src": "photos/striped-parrotfish-1.jpg"
+      },
+      {
+        "src": "photos/striped-parrotfish-2.jpg"
+      },
+      {
+        "src": "photos/striped-parrotfish-3.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 28,
+    "family": "Scaridae",
+    "common": "Stoplight parrotfish",
+    "scientific": "Sparisoma viride",
+    "cue": "TP green • distinctive yellow blotch near pectoral region • major phase change",
+    "group": 6,
+    "groupTitle": "Pectoral-fin Swimmers / Obvious Scales",
+    "photos": [
+      {
+        "src": "photos/stoplight-parrotfish-1.jpg"
+      },
+      {
+        "src": "photos/stoplight-parrotfish-2.jpg"
+      },
+      {
+        "src": "photos/stoplight-parrotfish-3.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 29,
+    "family": "Scaridae",
+    "common": "Redband parrotfish",
+    "scientific": "Sparisoma aurofrenatum",
+    "cue": "Smaller parrotfish • reddish facial and body markings • phases differ",
+    "group": 6,
+    "groupTitle": "Pectoral-fin Swimmers / Obvious Scales",
+    "photos": [
+      {
+        "src": "photos/redband-parrotfish-1.jpg"
+      },
+      {
+        "src": "photos/redband-parrotfish-2.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 30,
+    "family": "Scaridae",
+    "common": "Redtail parrotfish",
+    "scientific": "Sparisoma chrysopterum",
+    "cue": "IP often brown-grey with conspicuous reddish tail • TP greener",
+    "group": 6,
+    "groupTitle": "Pectoral-fin Swimmers / Obvious Scales",
+    "photos": [
+      {
+        "src": "photos/redtail-parrotfish-1.jpg"
+      },
+      {
+        "src": "photos/redtail-parrotfish-2.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 31,
+    "family": "Scaridae",
+    "common": "Redfin parrotfish",
+    "scientific": "Sparisoma rubripinne",
+    "cue": "Reddish fins prominent • robust body • IP and TP differ strongly",
+    "group": 6,
+    "groupTitle": "Pectoral-fin Swimmers / Obvious Scales",
+    "photos": [
+      {
+        "src": "photos/redfin-parrotfish-1.jpg"
+      },
+      {
+        "src": "photos/redfin-parrotfish-2.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 32,
+    "family": "Acanthuridae",
+    "common": "Blue tang",
+    "scientific": "Acanthurus coeruleus",
+    "cue": "Deep disc-like body • caudal scalpel • juvenile yellow • adult blue",
+    "group": 1,
+    "groupTitle": "Disks & Ovals / Colourful",
+    "photos": [
+      {
+        "src": "photos/blue-tang-1.jpg"
+      },
+      {
+        "src": "photos/blue-tang-2.jpg"
+      }
+    ],
+    "aliases": [
+      "Atlantic blue tang",
+      "Caribbean blue tang"
+    ]
+  },
+  {
+    "id": 33,
+    "family": "Acanthuridae",
+    "common": "Ocean surgeonfish",
+    "scientific": "Acanthurus tractus",
+    "cue": "Grey-olive body • no strong dark bars • caudal scalpel • pale tail-base marking",
+    "group": 1,
+    "groupTitle": "Disks & Ovals / Colourful",
+    "photos": [
+      {
+        "src": "photos/ocean-surgeonfish-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 34,
+    "family": "Acanthuridae",
+    "common": "Doctorfish",
+    "scientific": "Acanthurus chirurgus",
+    "cue": "Several dark vertical bars on body • caudal scalpel often brightly outlined",
+    "group": 1,
+    "groupTitle": "Disks & Ovals / Colourful",
+    "photos": [
+      {
+        "src": "photos/doctorfish-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 36,
+    "family": "Pomacanthidae",
+    "common": "Queen angelfish",
+    "scientific": "Holacanthus ciliaris",
+    "cue": "Adult blue-yellow • blue-ringed crown on forehead • juvenile strongly banded",
+    "group": 1,
+    "groupTitle": "Disks & Ovals / Colourful",
+    "photos": [
+      {
+        "src": "photos/queen-angelfish-1.jpg"
+      },
+      {
+        "src": "photos/queen-angelfish-2.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 37,
+    "family": "Pomacanthidae",
+    "common": "Grey angelfish",
+    "scientific": "Pomacanthus arcuatus",
+    "cue": "Large grey adult • juvenile black with bright curved bands",
+    "group": 1,
+    "groupTitle": "Disks & Ovals / Colourful",
+    "photos": [
+      {
+        "src": "photos/grey-angelfish-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 38,
+    "family": "Pomacanthidae",
+    "common": "French angelfish",
+    "scientific": "Pomacanthus paru",
+    "cue": "Dark adult with yellow-edged scales • juvenile black with yellow bands",
+    "group": 1,
+    "groupTitle": "Disks & Ovals / Colourful",
+    "photos": [
+      {
+        "src": "photos/french-angelfish-1.jpg"
+      },
+      {
+        "src": "photos/french-angelfish-2.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 39,
+    "family": "Chaetodontidae",
+    "common": "Foureye butterflyfish",
+    "scientific": "Chaetodon capistratus",
+    "cue": "Tiny pointed mouth • dark eye band • huge ocellus near tail",
+    "group": 1,
+    "groupTitle": "Disks & Ovals / Colourful",
+    "photos": [
+      {
+        "src": "photos/foureye-butterflyfish-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 40,
+    "family": "Chaetodontidae",
+    "common": "Spotfin butterflyfish",
+    "scientific": "Chaetodon ocellatus",
+    "cue": "White-silvery body • yellow fins • dark eye band • small black dorsal spot",
+    "group": 1,
+    "groupTitle": "Disks & Ovals / Colourful",
+    "photos": [
+      {
+        "src": "photos/spotfin-butterflyfish-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 41,
+    "family": "Chaetodontidae",
+    "common": "Banded butterflyfish",
+    "scientific": "Chaetodon striatus",
+    "cue": "White body crossed by strong black vertical bars • small pointed mouth",
+    "group": 1,
+    "groupTitle": "Disks & Ovals / Colourful",
+    "photos": [
+      {
+        "src": "photos/banded-butterflyfish-1.jpg"
+      }
+    ],
+    "aliases": [
+      "Barred butterflyfish"
+    ]
+  },
+  {
+    "id": 42,
+    "family": "Pomacentridae",
+    "common": "Sergeant major",
+    "scientific": "Abudefduf saxatilis",
+    "cue": "Five black vertical bars • yellowish upper body • compact damsel shape",
+    "group": 4,
+    "groupTitle": "Small Ovals",
+    "photos": [
+      {
+        "src": "photos/sergeant-major-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 43,
+    "family": "Pomacentridae",
+    "common": "Blue chromis",
+    "scientific": "Chromis cyanea",
+    "cue": "Brilliant blue • deeply forked tail • shallower body than most damselfish",
+    "group": 4,
+    "groupTitle": "Small Ovals",
+    "photos": [
+      {
+        "src": "photos/blue-chromis-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 44,
+    "family": "Pomacentridae",
+    "common": "Yellowtail damselfish",
+    "scientific": "Microspathodon chrysurus",
+    "cue": "Adult dark body and yellow tail • juveniles dark blue with bright blue spots",
+    "group": 4,
+    "groupTitle": "Small Ovals",
+    "photos": [
+      {
+        "src": "photos/yellowtail-damselfish-1.jpg"
+      },
+      {
+        "src": "photos/yellowtail-damselfish-2.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 45,
+    "family": "Pomacentridae",
+    "common": "Bicolor damselfish",
+    "scientific": "Stegastes partitus",
+    "cue": "Compact deep body • clear dark and light two-tone pattern",
+    "group": 4,
+    "groupTitle": "Small Ovals",
+    "photos": [
+      {
+        "src": "photos/bicolor-damselfish-1.jpg"
+      }
+    ],
+    "aliases": [
+      "Bicolour damselfish"
+    ]
+  },
+  {
+    "id": 46,
+    "family": "Pomacentridae",
+    "common": "Dusky damselfish",
+    "scientific": "Stegastes adustus",
+    "cue": "Dark adult • deep compact body • often defends algal patches",
+    "group": 4,
+    "groupTitle": "Small Ovals",
+    "photos": [
+      {
+        "src": "photos/dusky-damselfish-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 47,
+    "family": "Pomacentridae",
+    "common": "Cocoa damselfish",
+    "scientific": "Stegastes variabilis",
+    "cue": "Brown-olive adult • brighter juvenile • dark spot near pectoral base",
+    "group": 4,
+    "groupTitle": "Small Ovals",
+    "photos": [
+      {
+        "src": "photos/cocoa-damselfish-1.jpg"
+      },
+      {
+        "src": "photos/cocoa-damselfish-2.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 48,
+    "family": "Pomacentridae",
+    "common": "Beaugregory",
+    "scientific": "Stegastes leucostictus",
+    "cue": "Juveniles brighter blue-yellow • adults subdued • compact damsel body",
+    "group": 4,
+    "groupTitle": "Small Ovals",
+    "photos": [
+      {
+        "src": "photos/beaugregory-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 49,
+    "family": "Balistidae",
+    "common": "Queen triggerfish",
+    "scientific": "Balistes vetula",
+    "cue": "Rhomboid body • obvious first dorsal trigger • blue facial lines • long fin extensions",
+    "group": 9,
+    "groupTitle": "Odd-Shaped Swimmers",
+    "photos": [
+      {
+        "src": "photos/queen-triggerfish-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 50,
+    "family": "Balistidae",
+    "common": "Black durgon",
+    "scientific": "Melichthys niger",
+    "cue": "Dark body • bright blue-white lines at bases of dorsal and anal fins",
+    "group": 9,
+    "groupTitle": "Odd-Shaped Swimmers",
+    "photos": [
+      {
+        "src": "photos/black-durgon-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 51,
+    "family": "Monacanthidae",
+    "common": "Whitespotted filefish",
+    "scientific": "Cantherhines macrocerus",
+    "cue": "Compressed body • large first dorsal spine • white-spotted and orange phases",
+    "group": 9,
+    "groupTitle": "Odd-Shaped Swimmers",
+    "photos": [
+      {
+        "src": "photos/whitespotted-filefish-1.jpg"
+      },
+      {
+        "src": "photos/whitespotted-filefish-2.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 52,
+    "family": "Monacanthidae",
+    "common": "Orangespotted filefish",
+    "scientific": "Cantherhines pullus",
+    "cue": "Compressed body • longitudinal pale-dark pattern • orange spots may be faint",
+    "group": 9,
+    "groupTitle": "Odd-Shaped Swimmers",
+    "photos": [
+      {
+        "src": "photos/orangespotted-filefish-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 53,
+    "family": "Holocentridae",
+    "common": "Squirrelfish",
+    "scientific": "Holocentrus adscensionis",
+    "cue": "Very large eyes • red body with pale horizontal stripes • spiny dorsal fin",
+    "group": 7,
+    "groupTitle": "Reddish / Big Eyes",
+    "photos": [
+      {
+        "src": "photos/squirrelfish-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 54,
+    "family": "Holocentridae",
+    "common": "Soldierfish",
+    "scientific": "Myripristis jacobus",
+    "cue": "Red deeper body • enormous eyes • dark bar behind gill and eye region",
+    "group": 7,
+    "groupTitle": "Reddish / Big Eyes",
+    "photos": [
+      {
+        "src": "photos/soldierfish-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 55,
+    "family": "Muraenidae",
+    "common": "Spotted moray",
+    "scientific": "Gymnothorax moringa",
+    "cue": "Long eel-like body • no pectoral fins • pale body densely covered with dark spots",
+    "group": 10,
+    "groupTitle": "Eels & Rays",
+    "photos": [
+      {
+        "src": "photos/spotted-moray-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 56,
+    "family": "Diodontidae",
+    "common": "Porcupinefish",
+    "scientific": "Diodon hystrix",
+    "cue": "Rounded body • obvious long spines • large eyes • beak-like teeth • can inflate",
+    "group": 9,
+    "groupTitle": "Odd-Shaped Swimmers",
+    "photos": [
+      {
+        "src": "photos/porcupinefish-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 57,
+    "family": "Bothidae",
+    "common": "Peacock flounder",
+    "scientific": "Bothus lunatus",
+    "cue": "Flat asymmetric body • both eyes on upper side • blue ring-like spots",
+    "group": 8,
+    "groupTitle": "Bottom-Dwellers / Odd Shapes",
+    "photos": [
+      {
+        "src": "photos/peacock-flounder-1.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 58,
+    "family": "Sciaenidae",
+    "common": "Spotted drum",
+    "scientific": "Equetus punctatus",
+    "cue": "Black-and-white pattern • elongated dorsal fin • adults spotted on rear body and fins",
+    "group": 9,
+    "groupTitle": "Odd-Shaped Swimmers",
+    "photos": [
+      {
+        "src": "photos/spotted-drum-1.jpg"
+      },
+      {
+        "src": "photos/spotted-drum-2.jpg"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": 59,
+    "family": "Scorpaenidae",
+    "common": "Lionfish",
+    "scientific": "Pterois sp.",
+    "cue": "Long venomous dorsal spines • broad fan-like pectorals • red-brown and white bands",
+    "group": 8,
+    "groupTitle": "Bottom-Dwellers / Odd Shapes",
+    "photos": [
+      {
+        "src": "photos/lionfish-1.jpg"
+      }
+    ],
+    "aliases": [
+      "Lionfish spp."
+    ]
+  },
+  {
+    "id": 60,
+    "family": "Dasyatidae",
+    "common": "Southern stingray",
+    "scientific": "Hypanus americanus",
+    "cue": "Diamond-shaped disc • long whip-like tail • smooth back • often rests on sand",
+    "group": 10,
+    "groupTitle": "Eels & Rays",
+    "photos": [
+      {
+        "src": "photos/southern-stingray-1.jpg"
+      }
+    ],
+    "aliases": [
+      "Stingray"
+    ]
+  }
+]

@@ -1,0 +1,2 @@
+CREATE INDEX `idx_submissions_status_submitted_at` ON `submissions` (`status`,`submitted_at`);--> statement-breakpoint
+CREATE INDEX `idx_submissions_scientific_status` ON `submissions` (`scientific_name`,`status`);
