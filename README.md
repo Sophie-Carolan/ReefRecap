@@ -52,3 +52,7 @@ Editable source snapshots and licensing notes are in learning-tools/. The full t
 The homepage and publications page include a collaboration invitation. Official funding/partner logos are stored locally in assets/logos and linked to the organisations. Logo sources: ONE Planet DTP’s official page (research.ncl.ac.uk/one-planet/) for ONE Planet, NERC/UKRI, Newcastle, and Northumbria; Operation Wallacea’s official site (opwall.com) for its logo. Keep logos in their original colours and proportions.
 
 The publication PDF is intentionally not served here; visitors go to Frontiers. Earlier Git commits may still contain the previously added PDF.
+
+## Latest news
+
+The homepage introduces Sophie first, then shows Latest news. news.js retires news items using the current date in Europe/London whenever a visitor loads or returns to the page; it also checks once a minute while open. No local server, scheduled task, or laptop needs to stay running. A talk is removed from news the day after its date; a publication is removed six calendar months after publication. Set each data-news-expires value to the first date it should no longer appear. Current examples: NHSN talk expires 2027-01-12, paper expires 2027-04-06. Full entries remain on the Talks and Publications pages, and the NHSN entry changes to Past talk after 11 January.
