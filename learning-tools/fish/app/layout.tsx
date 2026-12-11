@@ -1,3 +1,4 @@
+import EmbedSize from "./embed-size";
 import type { Metadata } from "next";
 import "./globals.css";
 
@@ -20,7 +21,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>
+      <body><div id="tool-content">
         <header className="site-header">
           <a className="brand" href="/" aria-label="Caribbean Reef Fish ID home">
             <img className="reef-mark" src="/reef-mark.svg" alt=""/><span className="brand-copy">
@@ -38,7 +39,7 @@ export default function RootLayout({
         </header>
         {children}
 <p className="photo-credits">Reference photos © their respective photographers and rights holders. No ownership claimed. <a href="mailto:sophie@carolan.be">Credits or removal requests</a>.</p>
-      </body>
+      <EmbedSize /></div></body>
     </html>
   );
 }

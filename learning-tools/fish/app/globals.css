@@ -24,3 +24,10 @@
 
 /* Discreet, single photo-credit note at the foot of the tool. */
 p.photo-credits{display:block;max-width:1200px;margin:12px auto 20px;padding:0 20px;border:0;border-radius:0;background:none;box-shadow:none;font-size:.75rem;line-height:1.5;color:#71616c}p.photo-credits a{color:inherit;text-decoration:underline}
+
+#tool-content{display:flow-root;min-width:0}img{max-width:100%}button,input,select,textarea{max-width:100%}
+
+@media(max-width:600px){
+.site-header{position:relative;display:block;padding:8px 12px}.site-header .brand{margin:0 0 8px;max-width:100%;width:auto}.site-header .reef-mark{width:40px;height:38px}.site-header nav{display:flex;flex-wrap:wrap;gap:2px 5px;overflow:visible}.site-header nav a{font-size:.875rem!important;padding:10px 8px;min-height:44px}.brand-copy{min-width:0}.brand-copy strong{font-size:.875rem}
+.practice-top{position:static;top:auto;gap:5px;padding:6px 12px}.practice-top .text-button{min-height:44px}.practice-top span{padding:5px 7px}.fish-photo{height:auto;aspect-ratio:4/3;min-height:0;max-height:none}.fish-photo img{height:100%;max-height:none;min-height:0;object-fit:contain}.question-panel{padding:16px}.sticky-action{position:static;left:auto;right:auto;bottom:auto;width:100%;margin-top:12px;box-shadow:none}.answer-options button{min-height:48px;overflow-wrap:anywhere}.flashcard{height:440px;height:clamp(350px,65svh,520px)}.flash-face.back{padding:20px;overflow-y:auto}.flash-controls{position:static;gap:8px}.flash-controls button{min-height:48px}.key-compare{grid-template-columns:1fr!important}.key-choices button{min-height:110px}.segments button{min-height:48px;white-space:normal}.school-manager-login input{min-width:0}.form-card input,.form-card select,.answer-set input{font-size:16px}.school-banner{color:var(--plum,#542d50)}
+}
