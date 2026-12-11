@@ -155,6 +155,7 @@ export default function QuizApp({ seedFish }: { seedFish: Fish[] }) {
           <button className={photoPool === "both" ? "active" : ""} onClick={() => setPhotoPool("both")}>Both</button>
         </div>
         <p className="pool-description">{poolDescriptions[photoPool]}</p>
+        {photoPool !== "school" && <p className="reference-credit">Reference/training photographs belong to their respective photographers and copyright holders. Sophie Carolan does not claim authorship or ownership.</p>}
         {setupStatus && <div className="status error" role="status">{setupStatus}</div>}
         <div className="mode-grid">
           <button onClick={() => start("1")}><b>Level 1</b><span>Choose the family</span></button>
