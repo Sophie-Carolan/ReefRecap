@@ -37,7 +37,7 @@ export default function RootLayout({
           </nav>
         </header>
         {children}
-<aside className="photo-credits" aria-label="Photo credits"><h2>Photo credits</h2><p>The reference and training photographs are not my own, and I do not claim authorship or copyright in them. All credit and copyright remain with their respective photographers and rights holders.</p><p>These images are presented as identification learning references. This notice does not grant permission to reuse them. For a credit correction or removal request, please <a href="mailto:sophie@carolan.be">contact Sophie</a>.</p></aside>
+<p className="photo-credits">Reference photos © their respective photographers and rights holders. No ownership claimed. <a href="mailto:sophie@carolan.be">Credits or removal requests</a>.</p>
       </body>
     </html>
   );
